@@ -36,3 +36,6 @@ Heatmaps and bar charts for hotspot detection
 Tools Used
 
 Microsoft Excel (Pivot Tables, Charts, Slicers, Conditional Formatting)
+
+Due to size limitations, the complete Excel dashboard can be accessed here:  
+https://docs.google.com/spreadsheets/d/1W_PMbciNC3mRyhLJ6eeMA0So0IshpjHO/edit?usp=sharing&ouid=110796976906771929020&rtpof=true&sd=true
